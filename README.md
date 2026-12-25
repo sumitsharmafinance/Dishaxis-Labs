@@ -12,7 +12,7 @@ Static GitHub Pages site. Open index.html to preview locally. No package manager
 
 - index.html contains the story, founders, WhatsApp and phone links, and AnalystDeck destination.
 - css/site.css controls the typography, compass and responsive layouts.
-- js/site.js contains the screenshot gallery and sample production expenses. The demo only changes browser memory. It sends no data.
+- js/site.js contains the screenshot gallery and six interactive business examples. The demo only changes browser memory. It sends no data.
 - assets/brand contains vector versions traced from the supplied Dishaxis mark.
 - assets/analystdeck contains 13 screenshots and four icons from https://github.com/sumitsharmafinance/AnalystDeck/tree/main/assets (RC7).
 

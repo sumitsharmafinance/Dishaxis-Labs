@@ -81,3 +81,15 @@ header .pill{padding:8px 14px}
 .ledger .bar{font-size:15px}.people>div{gap:6px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+.industries{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 42px}
+.industries button{border:1px solid #cad3df;border-radius:28px;padding:10px 16px;font-size:15px}
+.industries button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#try{font-weight:600;color:var(--blue)}
+.scenarios h3{max-width:23ch}
+@media(max-width:550px){
+.industries{display:grid;grid-template-columns:1fr 1fr;margin:20px 0 28px}
+.industries button{font-size:14px;padding:10px 2px}
+.scenarios{gap:20px}
+#bills button{min-height:42px}
+}
